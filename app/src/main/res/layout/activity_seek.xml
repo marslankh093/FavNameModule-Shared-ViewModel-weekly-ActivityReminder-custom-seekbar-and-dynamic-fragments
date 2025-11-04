@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#FFC0CB"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Current value -->
+    <TextView
+        android:id="@+id/valueText"
+        android:text="1"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Custom seekbar row -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Minus Button -->
+        <ImageButton
+            android:id="@+id/btnMinus"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_minus"
+            app:tint="#FFFFFF"
+            android:contentDescription="Decrease"
+            android:layout_width="40dp"
+            android:layout_height="40dp"/>
+
+        <!-- SeekBar -->
+        <SeekBar
+            android:id="@+id/customSeekBar"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="1"
+            android:thumb="@drawable/ic_foot"
+            android:progressDrawable="@drawable/custom_seekbar_progress"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"/>
+
+        <!-- Plus Button -->
+        <ImageButton
+            android:id="@+id/btnPlus"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_plus"
+            android:contentDescription="Increase"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            app:tint="#FFFFFF" />
+    </LinearLayout>
+
+</LinearLayout>
